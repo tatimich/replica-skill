@@ -1,0 +1,880 @@
+{
+ "corte": "2026-12-09",
+ "status": {
+  "A": "Análise ou apoio a minutas",
+  "T": "Triagem ou precedentes",
+  "D": "Documentação disponível",
+  "I": "Módulo local a confirmar"
+ },
+ "courts": [
+  {
+   "uf": "AC",
+   "name": "Acre",
+   "region": "Norte",
+   "status": "A",
+   "tools": "ADA",
+   "summary": "ADA, Assistente Digital Ampliada, auxilia minutas cíveis e criminais e permite aprimoramento textual por usuários internos.",
+   "scope": "Notícia de uso por magistrados e assessores e página institucional do sistema.",
+   "advice": "Confirme a versão e a unidade. Na área em que a ADA atue com análises ou minutas, dê localizadores separados para narrativa, prova-chave e pedidos.",
+   "test": "Alegação sem página em PDF escaneado: exija conferência visual e marque a cobertura parcial.",
+   "sources": [
+    "ac-ada",
+    "ac-sistema",
+    "ac-ada4"
+   ],
+   "primary": "ac-ada4"
+  },
+  {
+   "uf": "AL",
+   "name": "Alagoas",
+   "region": "Nordeste",
+   "status": "T",
+   "tools": "Aslan",
+   "summary": "Aslan foi apresentado pela Corregedoria para analisar petições intermediárias e direcionar o fluxo em implantação inicialmente delimitada.",
+   "scope": "Notícia institucional. Capacitação sobre minutas é evidência de formação.",
+   "advice": "Identifique com precisão o tipo de ato e o documento em petições intermediárias. Para a inicial, aplique o rito e o manual externo vigentes. Não atribua ao Aslan um filtro de mérito da inicial.",
+   "test": "Classe ou tipo de petição diverge do conteúdo: sinalize para revisão antes do protocolo.",
+   "sources": [
+    "al-aslan",
+    "al-curso"
+   ],
+   "primary": "al-aslan"
+  },
+  {
+   "uf": "AM",
+   "name": "Amazonas",
+   "region": "Norte",
+   "status": "A",
+   "tools": "Arandu",
+   "summary": "Arandu Gabinete apoia leitura e triagem de documentos, organização de dados e minutas. O ecossistema inclui transcrição de audiências.",
+   "scope": "Notícias e manual institucional do Arandu. A disponibilidade de uma função pode variar pelo módulo.",
+   "advice": "Diferencie o Arandu Gabinete da transcrição de audiências. Organize documentos por questão e indique o arquivo e o intervalo exato de mídia relevante.",
+   "test": "Transcrição conflita com áudio: preserve o original e confira o trecho antes de redigir.",
+   "sources": [
+    "am-arandu",
+    "am-manual"
+   ],
+   "primary": "am-manual"
+  },
+  {
+   "uf": "AP",
+   "name": "Amapá",
+   "region": "Norte",
+   "status": "I",
+   "tools": "Gabinete do Juízo · JUCI",
+   "summary": "O CNJ registra adoção do Gabinete do Juízo no TJAP. A evolução generativa foi anunciada em âmbito nacional em 2026.",
+   "scope": "A leitura assistida ou geração de minutas por IA não foi confirmada no TJAP. JUCI é registrado como chatbot de atendimento.",
+   "advice": "Registre o módulo local como não confirmado até localizar fonte oficial por vara. Trate JUCI como atendimento. Use o roteiro geral e confirme o sistema de protocolo da unidade.",
+   "test": "Notícia nacional sem prova de ativação local: não a converta em regra do TJAP.",
+   "sources": [
+    "ap-gab",
+    "cnj-gab-ia",
+    "ap-juci"
+   ],
+   "primary": "ap-gab"
+  },
+  {
+   "uf": "BA",
+   "name": "Bahia",
+   "region": "Nordeste",
+   "status": "A",
+   "tools": "ElosIA Minuta · DikaIA · PROJUDI IA",
+   "summary": "ElosIA Minuta apoia a redação judicial. DikaIA pesquisa e compara peças. PROJUDI IA tem adoção prevista para os Juizados no Projudi.",
+   "scope": "Decreto, termos e manual. Vigência e cobertura do PROJUDI IA detalhadas na ficha da Bahia.",
+   "advice": "Confirme PJe ou Projudi por unidade. No PJe, articule fatos e pedidos com anexos numerados. Individualize contratos, titulares e períodos por causa da comparação de peças. No Projudi, confira vigência, cronograma, implantação e caráter público do processo segundo o ato local.",
+   "test": "Caso de Juizado em Projudi sem prova de habilitação da unidade: mantenha a rota jurídica e marque a disponibilidade da ferramenta como pendente.",
+   "sources": [
+    "ba-decreto",
+    "ba-dika",
+    "ba-projudi",
+    "ba-elos",
+    "ba-termos",
+    "ba-manual",
+    "ba-docs",
+    "site-pje-ba",
+    "site-projudi-ba",
+    "ba-integridade"
+   ],
+   "primary": "ba-elos"
+  },
+  {
+   "uf": "CE",
+   "name": "Ceará",
+   "region": "Nordeste",
+   "status": "A",
+   "tools": "Sara · Auri",
+   "summary": "Sara, integrado ao PJe, gera minuta de relatório a partir de peças identificadas. Auri consulta os autos, resume, indica documentos relevantes, apoia minutas e transcreve mídias.",
+   "scope": "Notícias e tutorial vinculado no lançamento do Sara. As funcionalidades dependem da solução e do perfil institucional.",
+   "advice": "Registre se a fonte trata do Sara ou da Auri no PJe. Coloque em texto o pedido e a controvérsia. Indique peças e trechos de áudio ou vídeo que permitam a conferência da síntese.",
+   "test": "Relatório sugere que um documento comprova a data, mas o anexo indica outra: a revisão deve detectar a diferença.",
+   "sources": [
+    "ce-sara",
+    "ce-auri"
+   ],
+   "primary": "ce-sara"
+  },
+  {
+   "uf": "DF",
+   "name": "Distrito Federal",
+   "region": "Centro-Oeste",
+   "status": "A",
+   "tools": "Microsoft 365 Copilot",
+   "summary": "Microsoft 365 Copilot foi implantado em gabinete judicial de 2º grau, com elaboração de minutas em experiência documentada.",
+   "scope": "Livro institucional com relato de implantação. Abrangência da experiência descrita é local.",
+   "advice": "Trate a experiência documentada de gabinete como localizada. Estruture o pedido urgente com localizadores e valide as normas externas da unidade.",
+   "test": "Fonte atesta um gabinete: o registro da skill deve preservar esse recorte.",
+   "sources": [
+    "df-copilot"
+   ],
+   "primary": "df-copilot"
+  },
+  {
+   "uf": "ES",
+   "name": "Espírito Santo",
+   "region": "Sudeste",
+   "status": "A",
+   "tools": "Gabinetes Inteligentes · LuzIA",
+   "summary": "Gabinetes Inteligentes descreve Gems para estudar autos e gerar minutas, com status reportado de produção. LuzIA analisa tecnicamente projetos de sentença em Juizados.",
+   "scope": "Ficha baseada em registro e ficha/notícia do CNJ para LuzIA. As funções documentadas têm objetos diferentes.",
+   "advice": "Separe o assistente de estudo de autos da revisão de projetos de sentença em Juizados. Estruture pedidos certos e verificáveis, com correspondência entre fundamentos e dispositivo pretendido.",
+   "test": "Correção de minuta de juiz leigo: não classifique a ação como análise direta da inicial.",
+   "sources": [
+    "es-gab",
+    "es-luz"
+   ],
+   "primary": "es-luz"
+  },
+  {
+   "uf": "GO",
+   "name": "Goiás",
+   "region": "Centro-Oeste",
+   "status": "A",
+   "tools": "Agaia · Berna",
+   "summary": "Agaia apoia redação/análise judicial. Berna identifica similaridade e padrões em demandas repetitivas, com expansão nacional.",
+   "scope": "Portal institucional, classificação pública de risco e ficha/FAQ nacional da Berna.",
+   "advice": "Diferencie apoio de redação e sinalização de similaridade. Em casos seriados, identifique período, contrato, causa individual, parte e prova correspondente.",
+   "test": "Duas iniciais semelhantes por tese, mas com contratos diferentes: registre e preserve as diferenças materiais.",
+   "sources": [
+    "go-ia",
+    "go-risco",
+    "cnj-berna"
+   ],
+   "primary": "go-risco"
+  },
+  {
+   "uf": "MA",
+   "name": "Maranhão",
+   "region": "Nordeste",
+   "status": "T",
+   "tools": "Maria Firmina · Projeto ANA",
+   "summary": "Robô Maria Firmina sugere precedentes qualificados no PJe. ANA contempla minutas e análise semântica em piloto. Gabinete do Juízo iniciou implantação piloto.",
+   "scope": "Relatório comprova uso de Firmina. Plano, integração e implantação piloto documentam as demais iniciativas.",
+   "advice": "Para sugestão de precedentes, explicite a questão jurídica e os fatos que distinguem o caso. Confira separadamente o status do ANA e do Gabinete do Juízo.",
+   "test": "Um tema repetitivo é apenas sugerido: confira acórdão, aderência e eventual distinção.",
+   "sources": [
+    "ma-firmina",
+    "ma-plano",
+    "ma-ana",
+    "ma-gabinete"
+   ],
+   "primary": "ma-firmina"
+  },
+  {
+   "uf": "MG",
+   "name": "Minas Gerais",
+   "region": "Sudeste",
+   "status": "A",
+   "tools": "Assistente TJMG · Radar",
+   "summary": "Assistente TJMG obtém documentos dos autos e produz resumos e textos de apoio, com status reportado em produção. Radar identifica repetitivos, com uso histórico documentado.",
+   "scope": "Registro CNJ/Sinapses reproduzido no BBSIA, treinamento e relatório de gestão.",
+   "advice": "Separe a leitura de documentos para resumos da identificação de repetitivos pelo Radar. Exponha fatos distintivos e mantenha referências verificáveis em todos os pedidos.",
+   "test": "Se um caso foi agrupado por tema, confira se a prova e o pedido autorizam a mesma solução jurídica.",
+   "sources": [
+    "mg-assis",
+    "mg-form",
+    "mg-radar",
+    "mg-nota"
+   ],
+   "primary": "mg-assis"
+  },
+  {
+   "uf": "MS",
+   "name": "Mato Grosso do Sul",
+   "region": "Centro-Oeste",
+   "status": "D",
+   "tools": "Gaia Minuta",
+   "summary": "Gaia Minuta tem instância sob domínio do TJMS. Os termos documentam análise de documentos e redação assistida. Outra iniciativa de automação de análise e redação foi registrada em desenvolvimento.",
+   "scope": "Termos públicos e ficha de projeto. Uso efetivo de Gaia Minuta por gabinete e sua escala não foram confirmados.",
+   "advice": "Os termos descrevem análise e minutas. Exija confirmação de unidade, módulo e vigência para afirmar uso concreto. Aplique a regra externa de sigilo e preserve originais.",
+   "test": "Existência de endpoint institucional não comprova adoção pela vara do usuário.",
+   "sources": [
+    "ms-gaia",
+    "ms-projeto"
+   ],
+   "primary": "ms-gaia"
+  },
+  {
+   "uf": "MT",
+   "name": "Mato Grosso",
+   "region": "Centro-Oeste",
+   "status": "A",
+   "tools": "LexIA",
+   "summary": "LexIA apoia análise de autos e minutas, com lançamento piloto para gabinetes e Juizados e posterior expansão. A corte publica regra específica para IA na atividade recursal.",
+   "scope": "Notícias de versões e expansão e notícia da portaria recursal. Escopo da portaria é específico.",
+   "advice": "Confirme fase da ferramenta e perfil do usuário. A regra publicada sobre atividade recursal deve ser aplicada apenas no seu âmbito. Em iniciais, dê localizador para cada afirmação de urgência.",
+   "test": "A fonte é uma portaria recursal: a skill deve impedir sua aplicação automática a uma inicial cível.",
+   "sources": [
+    "mt-piloto",
+    "mt-expansao",
+    "mt-portaria"
+   ],
+   "primary": "mt-expansao"
+  },
+  {
+   "uf": "PA",
+   "name": "Pará",
+   "region": "Norte",
+   "status": "A",
+   "tools": "Iandê · Gabinete do Juízo",
+   "summary": "Iandê auxilia relatórios, votos e ementas no PJe de 2º grau. O Gabinete do Juízo foi implantado inicialmente em 19 varas segundo o CNJ.",
+   "scope": "Diário oficial/plano, relato institucional e notícia de implantação em unidades delimitadas.",
+   "advice": "Distinga Iandê de 2º grau do módulo adotado por varas. Vincule os tópicos do caso a peças/eventos. Registre o alcance institucional confirmado.",
+   "test": "Transposição de norma de segundo grau para distribuição no primeiro: retornar à checagem de competência.",
+   "sources": [
+    "pa-iande",
+    "pa-uso",
+    "pa-gab"
+   ],
+   "primary": "pa-iande"
+  },
+  {
+   "uf": "PB",
+   "name": "Paraíba",
+   "region": "Nordeste",
+   "status": "A",
+   "tools": "MinutaIA · Sebastiana · Prima Facie",
+   "summary": "MinutaIA/Minuta TJPB auxilia a compreensão dos autos e a redação. Sebastiana 2.0 sugere movimentações do PJe. Prima Facie auxilia distribuição e classificação pelo teor da inicial.",
+   "scope": "Inventário, lançamento e notícia à advocacia. Funções distintas na mesma corte.",
+   "advice": "Diferencie minuta, sugestão de movimentação e apoio à distribuição. Valide assunto, classe e competência. Se houver sugestão automática, registre a decisão humana e a fonte.",
+   "test": "Em cumulação, confira assunto principal, assuntos complementares admitidos e coerência do pedido.",
+   "sources": [
+    "pb-portfolio",
+    "pb-seb",
+    "pb-prima"
+   ],
+   "primary": "pb-portfolio"
+  },
+  {
+   "uf": "PE",
+   "name": "Pernambuco",
+   "region": "Nordeste",
+   "status": "A",
+   "tools": "MAIA",
+   "summary": "MAIA auxilia análise de processos e preparação de minutas, com relato de uso em gabinete e nacionalização pelo CNJ.",
+   "scope": "Descrição institucional do fluxo e relato de uso. A preparação do texto segue sujeita a controle humano.",
+   "advice": "A MAIA apoia análise e minutas. Mostre separadamente relato, fatos provados, pontos controvertidos e pedidos. Registre o que é implantação local e o que é nacionalização.",
+   "test": "Resumo inclui inferência como fato incontroverso: classifique a inferência e aponte a fonte original.",
+   "sources": [
+    "pe-maia",
+    "pe-gabinete",
+    "cnj-maia",
+    "maia-cnj"
+   ],
+   "primary": "pe-maia"
+  },
+  {
+   "uf": "PI",
+   "name": "Piauí",
+   "region": "Nordeste",
+   "status": "A",
+   "tools": "Assessor.IA · JuLIA Triagem",
+   "summary": "Assessor.IA, no PJe, apoia a compreensão dos autos e a elaboração de textos jurídicos. JuLIA Triagem gera documento de triagem com informações preliminares, inclusive resumo.",
+   "scope": "Fichas públicas do OpalaLab descrevem a finalidade, o fluxo e a disponibilidade declarada.",
+   "advice": "Na inicial, faça convergir dados cadastrais, narrativa e pedidos. A triagem pode produzir registro preliminar. Dê referência a cada prova essencial e registre documentos sujeitos a sigilo.",
+   "test": "Se o valor da causa no cadastro divergir do cálculo, bloqueie a liberação interna até conferência.",
+   "sources": [
+    "pi-assessor",
+    "pi-triagem"
+   ],
+   "primary": "pi-triagem"
+  },
+  {
+   "uf": "PR",
+   "name": "Paraná",
+   "region": "Sul",
+   "status": "T",
+   "tools": "Larry · Ecossistema jAI",
+   "summary": "Larry compara processos e petições para identificar semelhanças. O ecossistema jAI, inclusive geração de minutas com análise de autos, foi objeto de cessão temporária para teste.",
+   "scope": "Ata do CGOVTIC, diário de 04/12/2026 e nota sobre revisão de resumos e integridade de documentos.",
+   "advice": "Explicite fatos que distinguem ações parecidas no Larry. Trate a cessão do jAI dentro do escopo de teste. Confira que o texto extraível corresponde ao conteúdo visível.",
+   "test": "Peça extraída com conteúdo invisível incompatível com a apresentação: volte ao original para revisão de integridade.",
+   "sources": [
+    "pr-larry",
+    "pr-teste",
+    "pr-nota"
+   ],
+   "primary": "pr-larry"
+  },
+  {
+   "uf": "RJ",
+   "name": "Rio de Janeiro",
+   "region": "Sudeste",
+   "status": "A",
+   "tools": "ASSIS",
+   "summary": "ASSIS consulta peças da base de processos, responde perguntas e gera propostas de minutas.",
+   "scope": "Página e portfólio oficiais descrevem a solução e a revisão por magistrados. Registro correlato aponta produção/uso regular.",
+   "advice": "Identifique eventos e páginas para facilitar a conferência de respostas sobre os autos. Diferencie disponibilidade do assistente e uso da ferramenta no ato concreto.",
+   "test": "Em dúvida sobre qual anexo foi usado para resumir, registre o fato como pendente até localizar o documento.",
+   "sources": [
+    "rj-assis",
+    "rj-rel",
+    "rj-reg"
+   ],
+   "primary": "rj-assis"
+  },
+  {
+   "uf": "RN",
+   "name": "Rio Grande do Norte",
+   "region": "Nordeste",
+   "status": "A",
+   "tools": "LÍVIA · Painel de Demandas Coletivas",
+   "summary": "Painel de Demandas Coletivas aplica PLN a iniciais para identificar ações coletivas. LÍVIA é reportado como gerador de relatórios e ementas para 2º grau e turmas recursais.",
+   "scope": "Notícia do Judiciário para o painel. Ficha baseada em dado CNJ/Sinapses para LÍVIA, lida como registro reportado, sem medição de cobertura.",
+   "advice": "Diferencie relatórios do segundo grau e leitura de iniciais para identificar temas coletivos. Se a demanda é individual, esclareça titularidade, objeto, alcance e prova do caso.",
+   "test": "Petição menciona problema coletivo, mas pede obrigação individual: destaque os limites subjetivos do pedido.",
+   "sources": [
+    "rn-painel",
+    "rn-livia"
+   ],
+   "primary": "rn-painel"
+  },
+  {
+   "uf": "RO",
+   "name": "Rondônia",
+   "region": "Norte",
+   "status": "A",
+   "tools": "GaIA · AssessorIA",
+   "summary": "AssessorIA integra PJe e Módulo Gabinete. GaIA auxilia a preparação de minutas. O plano de TIC prevê ampliar o uso em primeiro e segundo graus.",
+   "scope": "Plano de gestão e atos de instituição. A meta de ampliação não demonstra cobertura integral.",
+   "advice": "Confirme a ferramenta e o módulo PJe em uso pela unidade. Organize os autos por requisito e origem documental, mantendo os números oficiais quando conhecidos.",
+   "test": "Diferencie previsão de expansão no plano de TIC e operação em gabinete confirmado.",
+   "sources": [
+    "ro-ia",
+    "ro-atos"
+   ],
+   "primary": "ro-ia"
+  },
+  {
+   "uf": "RR",
+   "name": "Roraima",
+   "region": "Norte",
+   "status": "A",
+   "tools": "Atrium · ApoIA",
+   "summary": "Atrium foi disponibilizado pelo TJRR. O portal também documenta ApoIA para análise processual e automação assistida.",
+   "scope": "Portal e notícia de lançamento. Evidência de disponibilidade, sem cobertura de casos individualizados.",
+   "advice": "Consulte o portal e confirme quais módulos existem e quem os acessa. Se houver acesso restrito, registre o ato ou guia público consultado e aplique as regras externas confirmadas.",
+   "test": "Portal apresenta recurso interno: a skill não deve simular acesso ou autenticação da advocacia.",
+   "sources": [
+    "rr-portal",
+    "rr-atrium"
+   ],
+   "primary": "rr-portal"
+  },
+  {
+   "uf": "RS",
+   "name": "Rio Grande do Sul",
+   "region": "Sul",
+   "status": "A",
+   "tools": "GAIA Minuta",
+   "summary": "Gaia Minuta analisa documentos jurídicos e auxilia a preparação de minutas, com plataforma institucional e documentação de uso.",
+   "scope": "Termos e ambiente institucional. A seleção de documentos e o âmbito de cada versão dependem do fluxo de trabalho.",
+   "advice": "Identifique documentos-chave e indique a página nativa de cada arquivo. Antes de inferir extensão da leitura, confirme a versão e as peças selecionadas.",
+   "test": "Contrato citado em um resumo não foi apresentado na íntegra: preserve o status de prova incompleta.",
+   "sources": [
+    "rs-gaia",
+    "rs-amb"
+   ],
+   "primary": "rs-gaia"
+  },
+  {
+   "uf": "SC",
+   "name": "Santa Catarina",
+   "region": "Sul",
+   "status": "A",
+   "tools": "Classificadores do eproc · robô de minutas",
+   "summary": "Robô de IA que propõe minutas e classificadores de conteúdo para triagem e análise de petições, com iniciativa delimitada, entre outras, à Vara Estadual de Direito Bancário.",
+   "scope": "Notícia de lançamento, relatório anual e termo público de projeto do classificador. Verificar escopo por unidade e fluxo.",
+   "advice": "Confira se a especialidade e a unidade usam o fluxo descrito. Em direito bancário, identifique produto, data, contrato, operação e fundamento de cada pedido.",
+   "test": "Uma regra bancária localizada não deve ser extrapolada para outras competências.",
+   "sources": [
+    "sc-robo",
+    "sc-cgj",
+    "sc-termo"
+   ],
+   "primary": "sc-cgj"
+  },
+  {
+   "uf": "SE",
+   "name": "Sergipe",
+   "region": "Nordeste",
+   "status": "A",
+   "tools": "Bessa · eproc",
+   "summary": "Bessa foi lançada para o primeiro grau e apresentada a desembargadores. Em canal externo, o eproc sugere assunto a partir do texto da inicial.",
+   "scope": "Notícias e FAQ de peticionamento. Classificação externa e ferramenta de trabalho interno têm funções independentes.",
+   "advice": "Diferencie a Bessa em unidades judiciais da sugestão de assunto no eproc. Confirme dados cadastrados em paralelo ao texto da inicial.",
+   "test": "Sugestão de assunto genérico não deve alterar a tese ou substituir a conferência da classificação.",
+   "sources": [
+    "se-bessa",
+    "se-eproc"
+   ],
+   "primary": "se-eproc"
+  },
+  {
+   "uf": "SP",
+   "name": "São Paulo",
+   "region": "Sudeste",
+   "status": "A",
+   "tools": "eproc · GAIA Assistente · MinutaIA",
+   "summary": "eproc sugere assunto da inicial. GAIA Assistente apoia análise de iniciais e ementas. MinutaIA analisa conteúdo do processo e propõe minutas.",
+   "scope": "FAQ, notícia institucional e materiais de MinutaIA indicados em intranet.",
+   "advice": "Confirme eproc ou SAJ por unidade. No eproc, confira independentemente classe, assunto principal e subtópicos admitidos. A GAIA Assistente e a MinutaIA têm finalidades internas documentadas. Não extrapole o acesso da intranet.",
+   "test": "Sugestão de assunto pela IA conflita com a causa de pedir: justifique a escolha do cadastro, preservando a redação jurídica.",
+   "sources": [
+    "sp-assunto",
+    "sp-gaia",
+    "sp-minuta",
+    "sp-manuais",
+    "site-eproc-sp"
+   ],
+   "primary": "sp-manuais"
+  },
+  {
+   "uf": "TO",
+   "name": "Tocantins",
+   "region": "Norte",
+   "status": "A",
+   "tools": "GAIA Minuta",
+   "summary": "GAIA Minuta integra o trabalho de preparação de decisões em unidades do TJTO, com relato oficial de uso por magistrados e servidores.",
+   "scope": "Notícia institucional com prática em gabinete.",
+   "advice": "Verifique se a unidade utiliza o módulo descrito. Organize cronologia, prova e fundamentos conforme o rito e preserve consistência dos pedidos.",
+   "test": "Notícia relata prática em gabinete: registre adoção documentada naquele escopo, com cobertura estadual em aberto.",
+   "sources": [
+    "to-gaia"
+   ],
+   "primary": "to-gaia"
+  }
+ ],
+ "refs": {
+  "ac-ada": {
+   "title": "TJAC · Uso da ADA e novos recursos",
+   "url": "https://www.tjac.jus.br/2025/10/inteligencia-artificial-do-tjac-ganha-novos-recursos-para-aumentar-a-eficiencia-do-trabalho-judicial/"
+  },
+  "ac-ada4": {
+   "title": "TJAC · Lançamento da ADA 4.0",
+   "url": "https://www.tjac.jus.br/2026/12/tjac-lanca-versao-4-0-da-assistente-digital-ampliada-para-garantir-mais-agilidade-e-produtividade/"
+  },
+  "ac-sistema": {
+   "title": "TJAC · Sistema ADA",
+   "url": "https://webdev.tjac.jus.br/servicos/inteligencia-artificial/sistema-ada/"
+  },
+  "al-aslan": {
+   "title": "TJAL · Corregedoria, Aslan e petições intermediárias",
+   "url": "https://cgj.tjal.jus.br/?not=23323&pag=verNoticia"
+  },
+  "al-curso": {
+   "title": "ESMAL · Edital de formação sobre IA e minutas",
+   "url": "https://eventosesmal.tjal.jus.br/publico/download/720/EDITAL%20N%C2%BA%20344-%202025%20-%20IA%20-%20DR.%20M%C3%81RIO%20ASS.pdf#page=4"
+  },
+  "am-arandu": {
+   "title": "TJAM · Ecossistema Arandu e Arandu Gabinete",
+   "url": "https://www.tjam.jus.br/index.php/menu/sala-de-imprensa/17905-tecnologia-tjam-ecossistema-arandu-reune-solucoes-de-ia-para-apoiar-a-rotina-judicial"
+  },
+  "am-manual": {
+   "title": "TJAM · Manual de utilização da plataforma Arandu",
+   "url": "https://www.tjam.jus.br/index.php/manual-arandu"
+  },
+  "ap-gab": {
+   "title": "CNJ · TJAP inicia adoção do Gabinete do Juízo",
+   "url": "https://www.cnj.jus.br/gabinete-do-juizo-tjap-inicia-uso-de-sistema-que-permite-gestao-de-atividades-cotidianas/"
+  },
+  "ap-juci": {
+   "title": "BBSIA · Chatbot JUCI, espelho de dado CNJ/Sinapses",
+   "url": "https://bancobrasileiro.ia.br/judiciario/01KWD8Q8JZ8B4JS6J33DP8M3CW"
+  },
+  "ba-decreto": {
+   "title": "TJBA · Decreto Judiciário nº 1.028/2025, arts. 1º e 3º–6º",
+   "url": "https://www7.tjba.jus.br/secao/lerPublicacao.wsp?tmp.id=41052&tmp.mostrarDiv=sim&tmp.secao=9"
+  },
+  "ba-dika": {
+   "title": "TJBA · DikaIA, página institucional",
+   "url": "https://www.tjba.jus.br/portal/dikaia/"
+  },
+  "ba-docs": {
+   "title": "TJBA · Área de documentação do ElosIA, acesso autenticado",
+   "url": "https://elosminuta.tjba.jus.br/docs"
+  },
+  "ba-elos": {
+   "title": "TJBA · ElosIA Minuta, acesso e finalidade",
+   "url": "https://www.tjba.jus.br/portal/elosia-minuta/"
+  },
+  "ba-integridade": {
+   "title": "TJBA · Prevenção de fraudes envolvendo IA",
+   "url": "https://www.tjba.jus.br/portal/entenda-como-o-tjba-atua-para-prevenir-fraudes-envolvendo-inteligencia-artificial/"
+  },
+  "ba-manual": {
+   "title": "TJBA · Manual DikaIA v1.5, §§ 2 e 6",
+   "url": "https://www.tjba.jus.br/portal/wp-content/uploads/2026/01/TJBA-dikaIA-Manual-do-Usuario-v1.5.pdf#page=7"
+  },
+  "ba-projudi": {
+   "title": "TJBA · Decreto Judiciário nº 1.754/2026, arts. 1º, 4º, 6º, 9º–10",
+   "url": "https://www7.tjba.jus.br/secao/lerPublicacao.wsp?tmp.id=44236&tmp.mostrarDiv=sim&tmp.secao=9"
+  },
+  "ba-termos": {
+   "title": "TJBA · Termos de uso do ElosIA",
+   "url": "https://elosminuta.tjba.jus.br/termos-de-uso"
+  },
+  "ce-auri": {
+   "title": "TJCE · Auri no PJe, consultas, minutas e transcrição",
+   "url": "https://www.tjce.jus.br/noticias/extensao-de-inteligencia-artificial-auri-facilita-consultas-e-elaboracao-de-minutas-dentro-do-pje/"
+  },
+  "ce-sara": {
+   "title": "TJCE · Lançamento do Sara no PJe, com tutorial",
+   "url": "https://www.tjce.jus.br/noticias/sistema-de-analise-e-resumo-de-acoes-sara-judiciario-cearense-lanca-primeira-versao-da-ferramenta-de-ia-integrada-ao-pje/"
+  },
+  "cnj-berna": {
+   "title": "CNJ · Berna, uso nacional",
+   "url": "https://www.cnj.jus.br/tribunais-ja-podem-usar-ferramenta-de-ia-para-identificar-acoes-repetitivas-e-abusivas/"
+  },
+  "cnj-gab-ia": {
+   "title": "CNJ · Gabinete do Juízo, atualização do módulo de IA",
+   "url": "https://www.cnj.jus.br/gabinete-do-juizo-ganha-funcionalidade-de-ia-que-integra-chat-minutas-e-pesquisa-de-precedentes/"
+  },
+  "cnj-maia": {
+   "title": "CNJ · Nacionalização de MAIA e ConectAgente",
+   "url": "https://www.cnj.jus.br/conecta-leva-assistente-de-ia-e-central-de-ferramentas-a-magistrados-e-servidores-de-todo-o-pais/"
+  },
+  "cnj-norma": {
+   "title": "CNJ · Resolução nº 615/2025, página do ato e versão compilada",
+   "url": "https://atos.cnj.jus.br/atos/detalhar/6001"
+  },
+  "cpc": {
+   "title": "Código de Processo Civil, arts. 77, 189, 291–292, 300, 319–321, 371 e 489",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
+  },
+  "df-copilot": {
+   "title": "TJDFT · Relato de implantação do Copilot em gabinete",
+   "url": "https://www.tjdft.jus.br/institucional/imprensa/noticias/imagens-e-arquivos-2025/livro-ptd-e-ia_e-book-2-1.pdf/%40%40download/file/Livro%20PTD%20e%20IA_e-book%202.pdf#page=60"
+  },
+  "es-gab": {
+   "title": "BBSIA · Gabinetes Inteligentes, espelho CNJ/Sinapses",
+   "url": "https://bancobrasileiro.ia.br/judiciario/01KWD8Q93RBGF4B10P7PFCVZZP"
+  },
+  "es-luz": {
+   "title": "CNJ · Nacionalização da LuzIA do TJES",
+   "url": "https://www.cnj.jus.br/conecta-disponibiliza-solucao-de-ia-para-apoiar-juizados-especiais/"
+  },
+  "go-ia": {
+   "title": "TJGO · Agaia, Berna e iniciativas do tribunal",
+   "url": "https://www.tjgo.jus.br/index.php/agencia-de-noticias/noticias-ccs/20-destaque/36092-especial-inteligencia-artificial-acelera-a-prestacao-jurisdicional-e-coloca-o-tjgo-entre-os-tribunais-mais-inovadores-do-pais"
+  },
+  "go-risco": {
+   "title": "TJGO · Transparência e classificação de riscos",
+   "url": "https://simplesefacil.tjgo.jus.br/transparencia/static/classificacao_risco_ia.html"
+  },
+  "lei-eletronica": {
+   "title": "Lei nº 11.419/2006, processo eletrônico, art. 11",
+   "url": "https://planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11419.htm"
+  },
+  "ma-ana": {
+   "title": "TJMA · Documentação institucional MCP ANA PJe",
+   "url": "https://mcpana.tjma.jus.br/"
+  },
+  "ma-firmina": {
+   "title": "TJMA · Relatório de Gestão 2024, implantação do Robô Maria Firmina",
+   "url": "https://novogerenciador.tjma.jus.br/storage/arquivos/site_toada/relatorio_de_gestao_2024_06_02_2025_14_41_51.pdf#page=15"
+  },
+  "ma-gabinete": {
+   "title": "CNJ · Piloto do Gabinete do Juízo no TJMA",
+   "url": "https://www.cnj.jus.br/tjma-moderniza-rotina-de-magistrados-com-nova-plataforma-de-gestao/"
+  },
+  "ma-plano": {
+   "title": "TJMA · Plano de Gestão 2026–2028, Projeto ANA",
+   "url": "https://novogerenciador.tjma.jus.br/storage/arquivos/4abr/relatb3rio_plano_de_gesta3o_2026_2028_28_04_2026_18_26_14.pdf#page=10"
+  },
+  "maia-cnj": {
+   "title": "CNJ · MAIA, ficha técnica",
+   "url": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/justica-4-0/conheca-o-conecta/maia/"
+  },
+  "mg-assis": {
+   "title": "BBSIA · Assistente TJMG, espelho de dado CNJ/Sinapses",
+   "url": "https://bancobrasileiro.ia.br/judiciario/01KWD8Q9XG3S4GR9XWFMFY19MV"
+  },
+  "mg-form": {
+   "title": "TJMG · Diário do Judiciário, treinamento do Assistente TJMG",
+   "url": "https://www8.tjmg.jus.br/juridico/diario/index.jsp?completa=interior%257C0702&dia=2809"
+  },
+  "mg-nota": {
+   "title": "CIJMG · Nota Técnica nº 19/2026, espelho oficial do TRF3",
+   "url": "https://www.trf3.jus.br/documentos/acom/anexos-noticias/2026/Nota_Tecnica_CIJMG__n._19_de_2026___Prompt_Injection.pdf#page=1"
+  },
+  "mg-radar": {
+   "title": "TJMG · Relatório 2018–2020, Radar e julgamento em lote",
+   "url": "https://bd-login.tjmg.jus.br/jspui/bitstream/tjmg/11364/1/Relatorio-gestao-18-20.pdf#page=37"
+  },
+  "ms-gaia": {
+   "title": "TJMS · Termos públicos de Gaia Minuta",
+   "url": "https://gaiaminuta.tjms.jus.br/termos-de-uso"
+  },
+  "ms-projeto": {
+   "title": "Mapa de IA · TJMS, iniciativa de análise e redação em desenvolvimento",
+   "url": "https://fabiocabral.pro/mapa-ia/tribunal/TJMS"
+  },
+  "mt-expansao": {
+   "title": "TJMT · Expansão da LexIA",
+   "url": "https://www.tjmt.jus.br/noticias/2025/12/lexia-em-expansao-tecnologia-que-aproxima-o-judiciario-cidadao"
+  },
+  "mt-piloto": {
+   "title": "TJMT · Lançamento piloto da LexIA",
+   "url": "https://www.tjmt.jus.br/noticias/2025/4/tjmt-lanca-lexia-como-projeto-piloto-oficialmente-para-todos-os-gabinetes-e-juizados"
+  },
+  "mt-portaria": {
+   "title": "TJMT · Notícia sobre a portaria da atividade recursal",
+   "url": "https://www.tjmt.jus.br/noticias/2026/4/nova-portaria-regulamenta-uso-inteligencia-artificial-em-decisoes-recursais"
+  },
+  "oab": {
+   "title": "CFOAB · Recomendação nº 001/2024, texto no voto aprovado",
+   "url": "https://s.oab.org.br/arquivos/2024/11/80a03f8d-e4cb-4bac-a3ea-357009f77d3f.pdf#page=2"
+  },
+  "pa-gab": {
+   "title": "CNJ · Adoção do Gabinete do Juízo em 19 varas do TJPA",
+   "url": "https://www.cnj.jus.br/gabinete-do-juizo-19-varas-do-tjpa-adotam-modulo-de-gestao-de-gabinetes-com-ia/"
+  },
+  "pa-iande": {
+   "title": "TJPA · Diário da Justiça, Iandê no PJe de 2º grau",
+   "url": "https://www.tjpa.jus.br/CMSPortal/VisualizarArquivo?idArquivo=2261644#page=46"
+  },
+  "pa-uso": {
+   "title": "TJPA · Relato de uso institucional da Iandê",
+   "url": "https://www.tjpa.jus.br/CMSPortal/VisualizarArquivo?idArquivo=2274821#page=11"
+  },
+  "pb-portfolio": {
+   "title": "TJPB · Inventário de soluções de IA",
+   "url": "https://www.tjpb.jus.br/ia-no-tjpb"
+  },
+  "pb-prima": {
+   "title": "TJPB · Prima Facie, apoio à distribuição",
+   "url": "https://www.tjpb.jus.br/w/tjpb-inova-e-utiliza-intelig%C3%AAncia-artificial-para-facilitar-a-distribui%C3%A7%C3%A3o-de-processos-e-beneficiar-a-advocacia"
+  },
+  "pb-seb": {
+   "title": "TJPB · Sebastiana 2.0 no PJe",
+   "url": "https://www.tjpb.jus.br/w/tjpb-lan%C3%A7a-o-sebastiana-2.0-e-avan%C3%A7a-na-moderniza%C3%A7%C3%A3o-do-judici%C3%A1rio-e-integra%C3%A7%C3%A3o-ao-pje"
+  },
+  "pe-gabinete": {
+   "title": "TJPE · Uso de IA em gabinete de desembargador",
+   "url": "https://portal.tjpe.jus.br/-/desembargador-alexandre-pimentel-zera-acervo-do-gabinete-com-o-uso-da-inteligencia-artificial"
+  },
+  "pe-maia": {
+   "title": "TJPE · Funcionamento e nacionalização da MAIA",
+   "url": "https://portal.tjpe.jus.br/web/portal/comunicacao/noticias/-/asset_publisher/ubhL04hQXv5n/content/sobre-a-nacionaliza%C3%A7%C3%A3o-da-ia-generativa-maia-do-tjpe?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ubhL04hQXv5n_redirect=https%3A%2F%2Fportal.tjpe.jus.br%2Fweb%2Fportal%2Fcomunicacao%2Fnoticias%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ubhL04hQXv5n%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_resetCur%3Dfalse%26p_r_p_assetEntryId%3D11361381%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ubhL04hQXv5n_cur%3D4%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ubhL04hQXv5n_delta%3D20&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ubhL04hQXv5n_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ubhL04hQXv5n_urlTitle=sobre-a-nacionaliza%25C3%25A7%25C3%25A3o-da-ia-generativa-maia-do-tjpe&p_r_p_assetEntryId=11361381&p_r_p_resetCur=false"
+  },
+  "pi-assessor": {
+   "title": "TJPI · OpalaLab, Assessor.IA no PJe",
+   "url": "https://opalalab.tjpi.jus.br/?page_id=2559"
+  },
+  "pi-triagem": {
+   "title": "TJPI · OpalaLab, implantação de JuLIA Triagem",
+   "url": "https://opalalab.tjpi.jus.br/?page_id=2325"
+  },
+  "pr-larry": {
+   "title": "TJPR · Ata do CGOVTIC, uso e expansão do Larry",
+   "url": "https://posse.tjpr.jus.br/documents/d/atas-das-comissoes/ata-3-reuniao-cgovtic-2025-sei#page=3"
+  },
+  "pr-nota": {
+   "title": "TJPR · Nota Técnica nº 15/2026, integridade de peças",
+   "url": "https://www.tjpr.jus.br/documents/d/comunicacao/nota_15#page=1"
+  },
+  "pr-teste": {
+   "title": "TJPR · Diário de 04/12/2026, cessão temporária para testes",
+   "url": "https://portal.tjpr.jus.br/e-dj/publico/diario/baixar.do%3Bjsessionid%3D8854054f3bf79e41c40d6b143206?tjpr.url.crypto=db9aa2bc595d99d95aa4ef22398087e31772d2855b57a12ec00ed3382c4c4543#page=40"
+  },
+  "rj-assis": {
+   "title": "TJRJ · Projeto ASSIS",
+   "url": "https://www.tjrj.jus.br/magistrado/servicos/assis/o-projeto"
+  },
+  "rj-reg": {
+   "title": "BBSIA · ASSIS, registro CNJ/Sinapses",
+   "url": "https://bancobrasileiro.ia.br/judiciario/01KWD8QBEH6ZWMZTK1W3SR7V0K"
+  },
+  "rj-rel": {
+   "title": "TJRJ · Relatório institucional, análise de peças e revisão",
+   "url": "https://portaltj.tjrj.jus.br/documents/d/guest/guia_rapido_do_usuario_sistema_assis_v-1-1#page=4"
+  },
+  "rn-livia": {
+   "title": "BBSIA · LÍVIA, espelho de dado CNJ/Sinapses",
+   "url": "https://bancobrasileiro.ia.br/judiciario/01KWD8Q9H44H0AYWYGD5XM6R5N"
+  },
+  "rn-painel": {
+   "title": "TJRN · Painel de Demandas Coletivas",
+   "url": "https://novonoticias.com.br/nova-ferramenta-do-tjrn-utiliza-ia-para-identificar-e-monitorar-demandas-coletivas/"
+  },
+  "ro-atos": {
+   "title": "TJRO · Atos de instituição nº 1.629 e 1.630/2025",
+   "url": "https://www.tjro.jus.br/institucional/secretarias/stic/governanca-tic/legis-norma/atos"
+  },
+  "ro-ia": {
+   "title": "TJRO · Plano de Gestão, GaIA e AssessorIA",
+   "url": "https://www.tjro.jus.br/plano-gestao-2024-2025/pg-avancos-tecnologicos"
+  },
+  "rr-atrium": {
+   "title": "TJRR · Atrium, disponibilização institucional",
+   "url": "https://ia.tjrr.jus.br/2026/11/04/atrium-tjrr-disponibiliza-plataforma-propria-de-inteligencia-artificial/"
+  },
+  "rr-portal": {
+   "title": "TJRR · Portal de inteligência artificial",
+   "url": "https://ia.tjrr.jus.br/"
+  },
+  "rs-amb": {
+   "title": "TJRS · Ambiente institucional Gaia Minuta",
+   "url": "https://gaiaminuta.tjrs.jus.br/termos-de-uso"
+  },
+  "rs-gaia": {
+   "title": "TJRS · Gaia Minuta, termos de uso",
+   "url": "https://gaiaminuta.tjrs.jus.br/termos-de-uso"
+  },
+  "sc-cgj": {
+   "title": "TJSC · Relatório da CGJ sobre análise de petições",
+   "url": "https://www.tjsc.jus.br/documents/728949/1224441/Relat%C3%B3rio%2BAnual%2BCGJ%2B2024%2B-%2B%C3%9ALTIMA%2BVERS%C3%83O.pdf/2b7e8a02-7d1b-bc25-901f-71a3005b32f1?t=1739389187041#page=19"
+  },
+  "sc-robo": {
+   "title": "TJSC · Lançamento de robô capaz de propor minutas",
+   "url": "https://www.tjsc.jus.br/pt/web/imprensa/-/poder-judiciario-de-sc-lanca-robo-dotado-de-inteligencia-artificial-e-capaz-de-propor-minutas?redirect=%2Fpt%2Fweb%2Fimprensa%2Fnoticias%3F_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_GP1QtxFaSsX0_cur%3D244%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_GP1QtxFaSsX0_delta%3D20%26p_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_GP1QtxFaSsX0%26p_p_lifecycle%3D0%26p_p_mode%3Dview%26p_p_state%3Dnormal%26p_r_p_resetCur%3Dfalse"
+  },
+  "sc-termo": {
+   "title": "TJSC · Termo de abertura do projeto do classificador",
+   "url": "https://www.tjsc.jus.br/documents/728949/2270501/SEI_8012686_TAPROBOCLASSIFICADOR.pdf/faaa3cba-9a90-d093-5b12-ba009f61811c?t=1741633708527#page=2"
+  },
+  "se-bessa": {
+   "title": "TJSE · Lançamento da Bessa no primeiro grau",
+   "url": "https://agencia.tjse.jus.br/noticias/item/16764-lancada-ia-bessa-para-as-unidades-do-1-grau-de-jurisdicao-do-tjse"
+  },
+  "se-eproc": {
+   "title": "TJSE · eproc, FAQ de triagem da inicial",
+   "url": "https://www.tjse.jus.br/portal/transparencia/dados-abertos/itemlist/category/99-eproc"
+  },
+  "site-eproc-sp": {
+   "title": "TJSP · Portal eproc, manuais e cronograma",
+   "url": "https://www.tjsp.jus.br/eproc"
+  },
+  "site-pje-ba": {
+   "title": "TJBA · Portal PJe",
+   "url": "https://www.tjba.jus.br/portal/pje/"
+  },
+  "site-projudi-ba": {
+   "title": "TJBA · Acesso ao Projudi",
+   "url": "https://projudi.tjba.jus.br/projudi/"
+  },
+  "sp-assunto": {
+   "title": "TJSP · IA na classificação de assunto do eproc",
+   "url": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=108726&pagina=1"
+  },
+  "sp-gaia": {
+   "title": "TJSP · FAQ eproc, GAIA e integração com IA",
+   "url": "https://www.tjsp.jus.br/eproc/Duvidas/Duvida?id=55&pagina=1"
+  },
+  "sp-manuais": {
+   "title": "TJSP · Manuais públicos do eproc",
+   "url": "https://www.tjsp.jus.br/eproc/manuaistutoriais"
+  },
+  "sp-minuta": {
+   "title": "TJSP · Divulgação da MinutaIA aos gabinetes",
+   "url": "https://portal.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115130"
+  },
+  "to-gaia": {
+   "title": "TJTO · Uso de GAIA Minuta em unidades",
+   "url": "https://tjto.jus.br/comunicacao/noticias/gaia-minuta-transforma-rotina-no-tjto-e-acelera-producao-de-decisoes-com-inteligencia-artificial"
+  }
+ },
+ "national": [
+  {
+   "tools": "Apoia",
+   "name": "TRF2 · CNJ",
+   "desc": "Leitura de peças selecionadas, resumos e preparação de texto. O manual registra recorte por limite de contexto do modelo e alertas de cobertura.",
+   "sources": [
+    "apoia-manual",
+    "apoia-exec",
+    "apoia-modelos",
+    "apoia-alertas",
+    "trf2-faq",
+    "pdpj"
+   ]
+  },
+  {
+   "tools": "Promptus",
+   "name": "TJPA · CNJ",
+   "desc": "Banco nacional de comandos e treinamento. Catálogo de prompts de trabalho judicial, com autenticação institucional quando aplicável.",
+   "sources": [
+    "cnj-promptus",
+    "cnj-promptus-faq",
+    "pdpj"
+   ]
+  },
+  {
+   "tools": "Berna",
+   "name": "TJGO · CNJ",
+   "desc": "Busca de similaridade e padrões para apoiar triagem, inclusive em demandas repetitivas.",
+   "sources": [
+    "cnj-berna",
+    "go-risco",
+    "cnj-litigancia"
+   ]
+  },
+  {
+   "tools": "MAIA",
+   "name": "TJPE · CNJ",
+   "desc": "Auxílio à análise processual e preparação de minutas. Nacionalização pelo Conecta.",
+   "sources": [
+    "maia-cnj",
+    "cnj-maia",
+    "pe-maia"
+   ]
+  },
+  {
+   "tools": "Gabinete do Juízo",
+   "name": "Justiça 4.0 · CNJ",
+   "desc": "Gestão de gabinetes e, conforme implantação, leitura assistida, precedentes, chat e minutas.",
+   "sources": [
+    "cnj-gab-ia",
+    "conecta-acesso",
+    "pdpj"
+   ]
+  },
+  {
+   "tools": "LuzIA",
+   "name": "TJES · CNJ",
+   "desc": "Análise técnica de projetos de sentença dos Juizados Especiais, com controle humano.",
+   "sources": [
+    "es-luz",
+    "pdpj"
+   ]
+  },
+  {
+   "tools": "LIA3R",
+   "name": "TRF3 · Justiça Federal",
+   "desc": "Resumos de peças, pesquisa e apoio a minutas. O acesso à solução nacional depende de adesão.",
+   "sources": [
+    "trf3-lia",
+    "trf3-transp"
+   ]
+  },
+  {
+   "tools": "Chat-JT",
+   "name": "CSJT · Justiça do Trabalho",
+   "desc": "IA generativa para assistência interna, com resumos e integração com PJe documentada no TRT24.",
+   "sources": [
+    "jt-ato",
+    "jt-trt",
+    "jt-cnj"
+   ]
+  }
+ ]
+}
